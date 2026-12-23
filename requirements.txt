@@ -1,0 +1,9 @@
+numpy>=1.24
+matplotlib>=3.7
+# --- optional -------------------------------------------------------------
+pytest>=7.4            # run the test suite
+fastapi>=0.110         # HTTP service (api.py)
+uvicorn>=0.27          # ASGI server for api.py
+httpx>=0.26            # FastAPI TestClient
+# tiktoken>=0.6        # exact GPT tokenisation  (set CHUNKING_USE_TIKTOKEN=1)
+# sentence-transformers>=2.6   # neural embeddings (set CHUNKING_USE_ST=1)

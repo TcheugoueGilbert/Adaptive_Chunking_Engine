@@ -1,0 +1,30 @@
+Adaptive chunking of plain_meeting_notes.txt
+Detected type : plain_text (confidence 0.98, margin 0.97)
+Pipeline      : sentence_overlap+token  (fallback used: False)
+Chunks        : 4
+
+------------------------------------------------------------------------------
+[plain_meeting_notes-0000] strategy=sentence_overlap + token | words=90 | tokens=101 | chars=0-502
+------------------------------------------------------------------------------
+notes from tuesday sync - people who came: dana, luis, priya, and me. we started late because the room booking was wrong again. dana said the vendor invoice is still not paid and she is waiting on finance. luis mentioned the warehouse count was off by about forty units but he thinks it is a data entry problem from last week. priya wants to move the training session to the following monday because two people are travelling. nobody objected to that.
+
+we talked about the spring catalogue for a while.
+
+------------------------------------------------------------------------------
+[plain_meeting_notes-0001] strategy=sentence_overlap + token | words=98 | tokens=107 | chars=453-1010
+------------------------------------------------------------------------------
+we talked about the spring catalogue for a while. the print deadline is the twelfth and the photos are only half done. dana will chase the photographer on wednesday. luis said the new supplier sent samples and the colours look different from the website which might cause returns. i said we should order a few more samples before we decide anything. priya agreed but said budget is tight this month.
+
+someone asked about the customer survey. it has been open for two weeks and only around ninety people replied. we think the email subject line was too long.
+
+------------------------------------------------------------------------------
+[plain_meeting_notes-0002] strategy=sentence_overlap + token | words=90 | tokens=102 | chars=965-1461
+------------------------------------------------------------------------------
+we think the email subject line was too long. priya will test a shorter one next time. also the free shipping banner on the homepage is confusing some people, at least three comments mentioned it. dana thinks we should remove it until after the sale ends.
+
+other things: the office printer is broken again, the heating is too high, and the kitchen needs more mugs. luis volunteered to buy mugs. we did not finish the item about the holiday rota so that moves to next week. next meeting same time.
+
+------------------------------------------------------------------------------
+[plain_meeting_notes-0003] strategy=sentence_overlap + token | words=19 | tokens=21 | chars=1438-1550
+------------------------------------------------------------------------------
+next meeting same time. dana will send the summary but probably not until thursday because of the invoice thing.

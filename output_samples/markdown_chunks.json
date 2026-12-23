@@ -1,0 +1,280 @@
+{
+  "document": "markdown_readme.md",
+  "detection": {
+    "type": "markdown",
+    "confidence": 0.6268,
+    "margin": 0.3586,
+    "scores": {
+      "markdown": 0.6268,
+      "technical_documentation": 0.2682,
+      "narrative": 0.0109,
+      "plain_text": 0.094
+    }
+  },
+  "pipeline": "structure+sentence+token",
+  "chunks": [
+    {
+      "chunk": "# Atlas Notes CLI\n\nAtlas Notes is a small command-line tool for keeping plain-text notes in a searchable local index. It is designed for people who live in the terminal and want fast capture without a heavy application.",
+      "strategy": "structure + sentence + token",
+      "length": 38,
+      "tokens": 44,
+      "metadata": {
+        "section_path": [
+          "Atlas Notes CLI"
+        ],
+        "heading_level": 1,
+        "start_char": 0,
+        "end_char": 219,
+        "n_sentences": 3,
+        "oversized": false,
+        "chunk_index": 0,
+        "strategy_chain": [
+          "structure",
+          "sentence",
+          "token"
+        ],
+        "doc_id": "markdown_readme",
+        "chunk_id": "markdown_readme-0000",
+        "n_chunks": 9,
+        "doc_type": "markdown",
+        "detection_confidence": 0.6268,
+        "fallback": false
+      }
+    },
+    {
+      "chunk": "## Installation\n\nAtlas Notes requires Python 3.10 or newer. Install it from the package index with `pip install atlas-notes`. After installation, run `atlas --version` to confirm that the command is available on your path.",
+      "strategy": "structure + sentence + token",
+      "length": 34,
+      "tokens": 49,
+      "metadata": {
+        "section_path": [
+          "Atlas Notes CLI",
+          "Installation"
+        ],
+        "heading_level": 2,
+        "start_char": 221,
+        "end_char": 443,
+        "n_sentences": 4,
+        "oversized": false,
+        "chunk_index": 1,
+        "strategy_chain": [
+          "structure",
+          "sentence",
+          "token"
+        ],
+        "doc_id": "markdown_readme",
+        "chunk_id": "markdown_readme-0001",
+        "n_chunks": 9,
+        "doc_type": "markdown",
+        "detection_confidence": 0.6268,
+        "fallback": false
+      }
+    },
+    {
+      "chunk": "### Docker\n\nIf you prefer containers, pull the image and mount your notes directory as a volume. The container stores its index in `/data/index`, so mounting that folder keeps the index between runs.\n\n```bash\ndocker pull atlas/notes:latest\ndocker run --rm -v \"$HOME/notes:/data\" atlas/notes:latest atlas search \"quarterly plan\"\n```",
+      "strategy": "structure + sentence + token",
+      "length": 48,
+      "tokens": 85,
+      "metadata": {
+        "section_path": [
+          "Atlas Notes CLI",
+          "Installation",
+          "Docker"
+        ],
+        "heading_level": 3,
+        "start_char": 445,
+        "end_char": 776,
+        "n_sentences": 7,
+        "oversized": false,
+        "chunk_index": 2,
+        "strategy_chain": [
+          "structure",
+          "sentence",
+          "token"
+        ],
+        "doc_id": "markdown_readme",
+        "chunk_id": "markdown_readme-0002",
+        "n_chunks": 9,
+        "doc_type": "markdown",
+        "detection_confidence": 0.6268,
+        "fallback": false
+      }
+    },
+    {
+      "chunk": "## Quick start\n\nCreate your first note with `atlas new \"Weekly review\"`. The tool opens your default editor, and when you save and close it the note is indexed automatically. Notes are stored as ordinary Markdown files, so you can edit them with any other tool at any time.\n\n- `atlas new <title>` creates a note.\n- `atlas search <query>` runs a full-text search.\n- `atlas tag <id> <tag>` adds a tag to an existing note.\n- `atlas export --format json` writes every note to a single file.",
+      "strategy": "structure + sentence + token",
+      "length": 88,
+      "tokens": 122,
+      "metadata": {
+        "section_path": [
+          "Atlas Notes CLI",
+          "Quick start"
+        ],
+        "heading_level": 2,
+        "start_char": 778,
+        "end_char": 1264,
+        "n_sentences": 8,
+        "oversized": false,
+        "chunk_index": 3,
+        "strategy_chain": [
+          "structure",
+          "sentence",
+          "token"
+        ],
+        "doc_id": "markdown_readme",
+        "chunk_id": "markdown_readme-0003",
+        "n_chunks": 9,
+        "doc_type": "markdown",
+        "detection_confidence": 0.6268,
+        "fallback": false
+      }
+    },
+    {
+      "chunk": "## Configuration\n\nAtlas reads its settings from `~/.config/atlas/config.toml`. Every option has a sensible default, so the file is optional.",
+      "strategy": "structure + sentence + token",
+      "length": 19,
+      "tokens": 34,
+      "metadata": {
+        "section_path": [
+          "Atlas Notes CLI",
+          "Configuration"
+        ],
+        "heading_level": 2,
+        "start_char": 1266,
+        "end_char": 1406,
+        "n_sentences": 3,
+        "oversized": false,
+        "chunk_index": 4,
+        "strategy_chain": [
+          "structure",
+          "sentence",
+          "token"
+        ],
+        "doc_id": "markdown_readme",
+        "chunk_id": "markdown_readme-0004",
+        "n_chunks": 9,
+        "doc_type": "markdown",
+        "detection_confidence": 0.6268,
+        "fallback": false
+      }
+    },
+    {
+      "chunk": "### Index options\n\nThe `index.refresh_seconds` option controls how often the background watcher rescans the notes folder. The default is 30 seconds. Lowering it makes new files appear in search results sooner, at the cost of more disk activity. The `index.max_note_kb` option skips files larger than the given size, which protects the index from accidentally pasted log files.",
+      "strategy": "structure + sentence + token",
+      "length": 57,
+      "tokens": 73,
+      "metadata": {
+        "section_path": [
+          "Atlas Notes CLI",
+          "Configuration",
+          "Index options"
+        ],
+        "heading_level": 3,
+        "start_char": 1408,
+        "end_char": 1784,
+        "n_sentences": 5,
+        "oversized": false,
+        "chunk_index": 5,
+        "strategy_chain": [
+          "structure",
+          "sentence",
+          "token"
+        ],
+        "doc_id": "markdown_readme",
+        "chunk_id": "markdown_readme-0005",
+        "n_chunks": 9,
+        "doc_type": "markdown",
+        "detection_confidence": 0.6268,
+        "fallback": false
+      }
+    },
+    {
+      "chunk": "### Editor options\n\nSet `editor.command` to the program that should open when you create a note. If it is not set, Atlas falls back to the `EDITOR` environment variable and then to `vi`.",
+      "strategy": "structure + sentence + token",
+      "length": 33,
+      "tokens": 46,
+      "metadata": {
+        "section_path": [
+          "Atlas Notes CLI",
+          "Configuration",
+          "Editor options"
+        ],
+        "heading_level": 3,
+        "start_char": 1786,
+        "end_char": 1972,
+        "n_sentences": 3,
+        "oversized": false,
+        "chunk_index": 6,
+        "strategy_chain": [
+          "structure",
+          "sentence",
+          "token"
+        ],
+        "doc_id": "markdown_readme",
+        "chunk_id": "markdown_readme-0006",
+        "n_chunks": 9,
+        "doc_type": "markdown",
+        "detection_confidence": 0.6268,
+        "fallback": false
+      }
+    },
+    {
+      "chunk": "## Troubleshooting\n\nIf search returns nothing for a note you just wrote, check that the watcher is running with `atlas status`. A stopped watcher is the most common cause of missing results. Running `atlas reindex` rebuilds the whole index from scratch and normally takes a few seconds for a thousand notes.",
+      "strategy": "structure + sentence + token",
+      "length": 51,
+      "tokens": 60,
+      "metadata": {
+        "section_path": [
+          "Atlas Notes CLI",
+          "Troubleshooting"
+        ],
+        "heading_level": 2,
+        "start_char": 1974,
+        "end_char": 2281,
+        "n_sentences": 4,
+        "oversized": false,
+        "chunk_index": 7,
+        "strategy_chain": [
+          "structure",
+          "sentence",
+          "token"
+        ],
+        "doc_id": "markdown_readme",
+        "chunk_id": "markdown_readme-0007",
+        "n_chunks": 9,
+        "doc_type": "markdown",
+        "detection_confidence": 0.6268,
+        "fallback": false
+      }
+    },
+    {
+      "chunk": "## License\n\nAtlas Notes is released under the MIT license. Contributions are welcome through pull requests on the project repository.",
+      "strategy": "structure + sentence + token",
+      "length": 20,
+      "tokens": 23,
+      "metadata": {
+        "section_path": [
+          "Atlas Notes CLI",
+          "License"
+        ],
+        "heading_level": 2,
+        "start_char": 2283,
+        "end_char": 2416,
+        "n_sentences": 3,
+        "oversized": false,
+        "chunk_index": 8,
+        "strategy_chain": [
+          "structure",
+          "sentence",
+          "token"
+        ],
+        "doc_id": "markdown_readme",
+        "chunk_id": "markdown_readme-0008",
+        "n_chunks": 9,
+        "doc_type": "markdown",
+        "detection_confidence": 0.6268,
+        "fallback": false
+      }
+    }
+  ]
+}

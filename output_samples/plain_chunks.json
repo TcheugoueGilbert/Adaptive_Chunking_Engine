@@ -1,0 +1,109 @@
+{
+  "document": "plain_meeting_notes.txt",
+  "detection": {
+    "type": "plain_text",
+    "confidence": 0.9815,
+    "margin": 0.9711,
+    "scores": {
+      "markdown": 0.0041,
+      "technical_documentation": 0.0041,
+      "narrative": 0.0104,
+      "plain_text": 0.9815
+    }
+  },
+  "pipeline": "sentence_overlap+token",
+  "chunks": [
+    {
+      "chunk": "notes from tuesday sync - people who came: dana, luis, priya, and me. we started late because the room booking was wrong again. dana said the vendor invoice is still not paid and she is waiting on finance. luis mentioned the warehouse count was off by about forty units but he thinks it is a data entry problem from last week. priya wants to move the training session to the following monday because two people are travelling. nobody objected to that.\n\nwe talked about the spring catalogue for a while.",
+      "strategy": "sentence_overlap + token",
+      "length": 90,
+      "tokens": 101,
+      "metadata": {
+        "start_char": 0,
+        "end_char": 502,
+        "n_sentences": 7,
+        "oversized": false,
+        "chunk_index": 0,
+        "strategy_chain": [
+          "sentence_overlap",
+          "token"
+        ],
+        "doc_id": "plain_meeting_notes",
+        "chunk_id": "plain_meeting_notes-0000",
+        "n_chunks": 4,
+        "doc_type": "plain_text",
+        "detection_confidence": 0.9815,
+        "fallback": false
+      }
+    },
+    {
+      "chunk": "we talked about the spring catalogue for a while. the print deadline is the twelfth and the photos are only half done. dana will chase the photographer on wednesday. luis said the new supplier sent samples and the colours look different from the website which might cause returns. i said we should order a few more samples before we decide anything. priya agreed but said budget is tight this month.\n\nsomeone asked about the customer survey. it has been open for two weeks and only around ninety people replied. we think the email subject line was too long.",
+      "strategy": "sentence_overlap + token",
+      "length": 98,
+      "tokens": 107,
+      "metadata": {
+        "start_char": 453,
+        "end_char": 1010,
+        "n_sentences": 9,
+        "oversized": false,
+        "chunk_index": 1,
+        "strategy_chain": [
+          "sentence_overlap",
+          "token"
+        ],
+        "doc_id": "plain_meeting_notes",
+        "chunk_id": "plain_meeting_notes-0001",
+        "n_chunks": 4,
+        "doc_type": "plain_text",
+        "detection_confidence": 0.9815,
+        "fallback": false
+      }
+    },
+    {
+      "chunk": "we think the email subject line was too long. priya will test a shorter one next time. also the free shipping banner on the homepage is confusing some people, at least three comments mentioned it. dana thinks we should remove it until after the sale ends.\n\nother things: the office printer is broken again, the heating is too high, and the kitchen needs more mugs. luis volunteered to buy mugs. we did not finish the item about the holiday rota so that moves to next week. next meeting same time.",
+      "strategy": "sentence_overlap + token",
+      "length": 90,
+      "tokens": 102,
+      "metadata": {
+        "start_char": 965,
+        "end_char": 1461,
+        "n_sentences": 8,
+        "oversized": false,
+        "chunk_index": 2,
+        "strategy_chain": [
+          "sentence_overlap",
+          "token"
+        ],
+        "doc_id": "plain_meeting_notes",
+        "chunk_id": "plain_meeting_notes-0002",
+        "n_chunks": 4,
+        "doc_type": "plain_text",
+        "detection_confidence": 0.9815,
+        "fallback": false
+      }
+    },
+    {
+      "chunk": "next meeting same time. dana will send the summary but probably not until thursday because of the invoice thing.",
+      "strategy": "sentence_overlap + token",
+      "length": 19,
+      "tokens": 21,
+      "metadata": {
+        "start_char": 1438,
+        "end_char": 1550,
+        "n_sentences": 2,
+        "oversized": false,
+        "chunk_index": 3,
+        "strategy_chain": [
+          "sentence_overlap",
+          "token"
+        ],
+        "doc_id": "plain_meeting_notes",
+        "chunk_id": "plain_meeting_notes-0003",
+        "n_chunks": 4,
+        "doc_type": "plain_text",
+        "detection_confidence": 0.9815,
+        "fallback": false
+      }
+    }
+  ]
+}

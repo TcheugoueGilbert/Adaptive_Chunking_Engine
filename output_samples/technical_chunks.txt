@@ -1,0 +1,41 @@
+Adaptive chunking of technical_rag_explainer.txt
+Detected type : technical_documentation (confidence 0.75, margin 0.59)
+Pipeline      : sentence+token  (fallback used: False)
+Chunks        : 5
+
+------------------------------------------------------------------------------
+[technical_rag_explainer-0000] strategy=sentence + token | words=88 | tokens=100 | chars=0-566
+------------------------------------------------------------------------------
+How a Retrieval-Augmented Generation Pipeline Works
+
+A retrieval-augmented generation system answers questions by combining a search component with a language model. The language model alone can only draw on what it saw during training, which means its knowledge is frozen and it may invent details when it is unsure. Retrieval fixes this by fetching relevant passages from an external knowledge base at question time and placing them in the prompt.
+
+The pipeline has two phases. The ingestion phase runs offline. Documents are loaded, cleaned and split into chunks.
+
+------------------------------------------------------------------------------
+[technical_rag_explainer-0001] strategy=sentence + token | words=90 | tokens=108 | chars=567-1120
+------------------------------------------------------------------------------
+Each chunk is converted into a vector by an embedding model, and the vectors are stored in an index such as HNSW or IVF. The index supports approximate nearest-neighbour search, which returns the vectors closest to a query in milliseconds even when there are millions of them.
+
+The query phase runs online. The user question is embedded with the same model used at ingestion. The index returns the top-k chunks by cosine similarity. An optional re-ranker, usually a cross-encoder, scores each question and chunk pair jointly and reorders the candidates.
+
+------------------------------------------------------------------------------
+[technical_rag_explainer-0002] strategy=sentence + token | words=97 | tokens=108 | chars=1121-1704
+------------------------------------------------------------------------------
+The best chunks are inserted into the prompt, and the language model generates an answer grounded in that context.
+
+Chunking determines what the index can ever return. If a chunk is too large, its embedding blends several topics and the similarity score becomes blurry. If it is too small, it loses the surrounding context, and the model receives fragments that are impossible to interpret. Typical production systems target between 200 and 500 tokens per chunk, with a hard limit set by the embedding model, which is often 512 tokens for sentence encoders and 8192 for newer models.
+
+------------------------------------------------------------------------------
+[technical_rag_explainer-0003] strategy=sentence + token | words=86 | tokens=101 | chars=1706-2274
+------------------------------------------------------------------------------
+Transformers make the embedding step possible. A transformer encodes a sequence of tokens with self-attention, so each token representation depends on every other token in the window. The attention cost grows quadratically with the sequence length, which is one reason chunks are kept short. The final vector is usually the mean of the token outputs, or the output of a special classification token, normalised to unit length.
+
+Latency has three main components: embedding the question, searching the index and generating the answer. In practice, generation dominates.
+
+------------------------------------------------------------------------------
+[technical_rag_explainer-0004] strategy=sentence + token | words=96 | tokens=106 | chars=2275-2887
+------------------------------------------------------------------------------
+Caching embeddings for repeated questions and limiting top-k to a handful of chunks are the cheapest optimisations. Failure analysis usually shows that wrong answers come from retrieval, not from generation: the correct passage was never in the top results because it was split across two chunks or buried inside a very long one.
+
+Evaluation therefore measures retrieval separately. Recall at k records whether the gold passage appears among the top k results. Mean reciprocal rank rewards placing it near the top. Only after retrieval is healthy does it make sense to evaluate answer faithfulness and relevance.

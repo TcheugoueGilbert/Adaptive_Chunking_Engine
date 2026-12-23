@@ -1,0 +1,173 @@
+{
+  "document": "blog_mixed_opinion.txt",
+  "detection": {
+    "type": "narrative",
+    "confidence": 0.9797,
+    "margin": 0.9672,
+    "scores": {
+      "markdown": 0.0039,
+      "technical_documentation": 0.0039,
+      "narrative": 0.9797,
+      "plain_text": 0.0125
+    }
+  },
+  "pipeline": "semantic+merge+token",
+  "chunks": [
+    {
+      "chunk": "Why I Stopped Trusting My Own Search Box\n\nLast spring I spent three weeks convinced that our new search feature was brilliant. The demo had gone well, my manager had smiled, and I had even bragged about it to a friend over coffee. Then a customer asked a question I had never tested, and the answer that came back was confidently, politely wrong.\n\nI went back through the logs that night and felt my stomach drop.",
+      "strategy": "semantic + merge + token",
+      "length": 76,
+      "tokens": 84,
+      "metadata": {
+        "start_char": 0,
+        "end_char": 413,
+        "n_sentences": 2,
+        "threshold": 0.05,
+        "mean_boundary_sim": 0.0779,
+        "chunk_index": 0,
+        "merged_from": 3,
+        "strategy_chain": [
+          "semantic",
+          "merge",
+          "token"
+        ],
+        "doc_id": "blog_mixed_opinion",
+        "chunk_id": "blog_mixed_opinion-0000",
+        "n_chunks": 6,
+        "doc_type": "narrative",
+        "detection_confidence": 0.9797,
+        "fallback": false
+      }
+    },
+    {
+      "chunk": "The right document had been in the system the whole time. The trouble was that we had sliced it into pieces so mechanically that the sentence containing the answer had been cut in half. One piece ended with the words \"the refund is available when\", and the next began with \"the order has not shipped\". Neither piece, on its own, said anything useful.\n\nIt is easy to blame the model in a moment like that.",
+      "strategy": "semantic + merge + token",
+      "length": 75,
+      "tokens": 87,
+      "metadata": {
+        "start_char": 414,
+        "end_char": 818,
+        "n_sentences": 1,
+        "threshold": 0.05,
+        "mean_boundary_sim": null,
+        "chunk_index": 1,
+        "merged_from": 2,
+        "strategy_chain": [
+          "semantic",
+          "merge",
+          "token"
+        ],
+        "doc_id": "blog_mixed_opinion",
+        "chunk_id": "blog_mixed_opinion-0001",
+        "n_chunks": 6,
+        "doc_type": "narrative",
+        "detection_confidence": 0.9797,
+        "fallback": false
+      }
+    },
+    {
+      "chunk": "People like to say that the machine is not smart enough, or that it needs more training. I think that is mostly a way of avoiding an uncomfortable truth: we had handed the machine a pile of torn paper and then acted surprised that it could not read the letter.\n\nSo I did the boring thing and read our chunks. Not a summary of them, not a dashboard, but the actual text, a few hundred pieces, one after another.",
+      "strategy": "semantic + merge + token",
+      "length": 79,
+      "tokens": 89,
+      "metadata": {
+        "start_char": 819,
+        "end_char": 1229,
+        "n_sentences": 2,
+        "threshold": 0.05,
+        "mean_boundary_sim": 0.1466,
+        "chunk_index": 2,
+        "merged_from": 2,
+        "strategy_chain": [
+          "semantic",
+          "merge",
+          "token"
+        ],
+        "doc_id": "blog_mixed_opinion",
+        "chunk_id": "blog_mixed_opinion-0002",
+        "n_chunks": 6,
+        "doc_type": "narrative",
+        "detection_confidence": 0.9797,
+        "fallback": false
+      }
+    },
+    {
+      "chunk": "It took an afternoon. Some were lovely. Some started in the middle of a thought. A few were nothing but a heading and a date. I realised that nobody on the team had ever looked at them, because the pipeline reported success and everyone moved on.\n\nWhat changed my mind most was how differently the documents behaved.",
+      "strategy": "semantic + merge + token",
+      "length": 57,
+      "tokens": 64,
+      "metadata": {
+        "start_char": 1230,
+        "end_char": 1546,
+        "n_sentences": 1,
+        "threshold": 0.05,
+        "mean_boundary_sim": null,
+        "chunk_index": 3,
+        "merged_from": 5,
+        "strategy_chain": [
+          "semantic",
+          "merge",
+          "token"
+        ],
+        "doc_id": "blog_mixed_opinion",
+        "chunk_id": "blog_mixed_opinion-0003",
+        "n_chunks": 6,
+        "doc_type": "narrative",
+        "detection_confidence": 0.9797,
+        "fallback": false
+      }
+    },
+    {
+      "chunk": "Our product guide, with its tidy headings, practically begged to be split along those headings. The long customer stories wandered from topic to topic, and cutting them at fixed lengths felt like carving a loaf of bread with a ruler. The meeting notes were the strangest of all, a stream of half sentences where no rule seemed right.",
+      "strategy": "semantic + merge + token",
+      "length": 58,
+      "tokens": 65,
+      "metadata": {
+        "start_char": 1547,
+        "end_char": 1880,
+        "n_sentences": 1,
+        "threshold": 0.05,
+        "mean_boundary_sim": null,
+        "chunk_index": 4,
+        "merged_from": 3,
+        "strategy_chain": [
+          "semantic",
+          "merge",
+          "token"
+        ],
+        "doc_id": "blog_mixed_opinion",
+        "chunk_id": "blog_mixed_opinion-0004",
+        "n_chunks": 6,
+        "doc_type": "narrative",
+        "detection_confidence": 0.9797,
+        "fallback": false
+      }
+    },
+    {
+      "chunk": "I am not saying there is a perfect method. There is not, and anyone who tells you otherwise is selling something. But I do believe that the first question should never be \"which splitter should we use?\" The first question should be \"what kind of thing are we splitting?\" Once you ask that, the rest becomes a conversation instead of a configuration.\n\nThese days, when someone shows me a demo, I ask to see ten random pieces of their data before I look at a single answer. It is a small habit, and it has saved me from a great deal of confident, polite wrongness.",
+      "strategy": "semantic + merge + token",
+      "length": 105,
+      "tokens": 122,
+      "metadata": {
+        "start_char": 1882,
+        "end_char": 2444,
+        "n_sentences": 2,
+        "threshold": 0.05,
+        "mean_boundary_sim": 0.1573,
+        "chunk_index": 5,
+        "merged_from": 4,
+        "strategy_chain": [
+          "semantic",
+          "merge",
+          "token"
+        ],
+        "doc_id": "blog_mixed_opinion",
+        "chunk_id": "blog_mixed_opinion-0005",
+        "n_chunks": 6,
+        "doc_type": "narrative",
+        "detection_confidence": 0.9797,
+        "fallback": false
+      }
+    }
+  ]
+}

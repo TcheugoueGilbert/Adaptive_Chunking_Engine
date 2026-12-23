@@ -1,0 +1,38 @@
+Adaptive chunking of narrative_story.txt
+Detected type : narrative (confidence 0.98, margin 0.97)
+Pipeline      : semantic+merge+token  (fallback used: False)
+Chunks        : 6
+
+------------------------------------------------------------------------------
+[narrative_story-0000] strategy=semantic + merge + token | words=71 | tokens=79 | chars=0-377
+------------------------------------------------------------------------------
+The Lighthouse Keeper's Letter
+
+Marta had kept the lamp at Harrow Point for nineteen winters, and she had never once received a letter. So when the supply boat left a thin cream envelope on the stone step, she carried it up the spiral stairs as if it might break. The wind pushed against the tower and the glass hummed softly, and she sat down beside the great lens to open it.
+
+------------------------------------------------------------------------------
+[narrative_story-0001] strategy=semantic + merge + token | words=70 | tokens=80 | chars=379-731
+------------------------------------------------------------------------------
+The handwriting was her brother's. She had not seen it in thirty years, not since the night he had walked out of their mother's kitchen and told them all that the sea was no place for a man with ambition. She had called him a coward then. He had called her a fool, and the door had closed behind him with a sound she could still hear on quiet evenings.
+
+------------------------------------------------------------------------------
+[narrative_story-0002] strategy=semantic + merge + token | words=62 | tokens=75 | chars=733-1062
+------------------------------------------------------------------------------
+"Dear Marta," the letter began, "I am told you are still at the light. I have thought of you every time I saw a beam across the water, in every harbour, under every sky." She stopped reading and looked out of the window. A single gull hung motionless against the grey, and beyond it the waves rolled in with their usual patience.
+
+------------------------------------------------------------------------------
+[narrative_story-0003] strategy=semantic + merge + token | words=78 | tokens=88 | chars=1064-1490
+------------------------------------------------------------------------------
+She remembered how he used to climb the rocks at low tide to collect shells for her, filling his pockets until his coat sagged on one side. Their father would scold him, and then, when he thought nobody was watching, he would turn the shells over in his rough hands and smile. Those had been good days, before the arguments, before the long silences that had grown like moss over everything.
+
+The letter went on for two pages.
+
+------------------------------------------------------------------------------
+[narrative_story-0004] strategy=semantic + merge + token | words=58 | tokens=66 | chars=1491-1766
+------------------------------------------------------------------------------
+He wrote that he had been a ship's engineer and then a harbour clerk, that he had married late and lost his wife young, and that he was tired in a way that sleep did not mend. He wrote that he was sorry. He did not ask her to forgive him, which was exactly why she wanted to.
+
+------------------------------------------------------------------------------
+[narrative_story-0005] strategy=semantic + merge + token | words=80 | tokens=93 | chars=1768-2194
+------------------------------------------------------------------------------
+When she finished, the light outside had begun to fade. Marta stood slowly, her knees aching, and lit the lamp as she did every evening, watching the beam swing out across the dark water. Then she went downstairs, found a pen in the kitchen drawer, and began to write back. She wrote that the door was open. She wrote that the shells were still on the windowsill, every one of them, and that the tide would be low on Thursday.

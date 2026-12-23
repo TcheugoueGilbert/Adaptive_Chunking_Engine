@@ -1,0 +1,173 @@
+{
+  "document": "narrative_story.txt",
+  "detection": {
+    "type": "narrative",
+    "confidence": 0.9819,
+    "margin": 0.9709,
+    "scores": {
+      "markdown": 0.0036,
+      "technical_documentation": 0.0036,
+      "narrative": 0.9819,
+      "plain_text": 0.0109
+    }
+  },
+  "pipeline": "semantic+merge+token",
+  "chunks": [
+    {
+      "chunk": "The Lighthouse Keeper's Letter\n\nMarta had kept the lamp at Harrow Point for nineteen winters, and she had never once received a letter. So when the supply boat left a thin cream envelope on the stone step, she carried it up the spiral stairs as if it might break. The wind pushed against the tower and the glass hummed softly, and she sat down beside the great lens to open it.",
+      "strategy": "semantic + merge + token",
+      "length": 71,
+      "tokens": 79,
+      "metadata": {
+        "start_char": 0,
+        "end_char": 377,
+        "n_sentences": 2,
+        "threshold": 0.05,
+        "mean_boundary_sim": 0.1667,
+        "chunk_index": 0,
+        "merged_from": 3,
+        "strategy_chain": [
+          "semantic",
+          "merge",
+          "token"
+        ],
+        "doc_id": "narrative_story",
+        "chunk_id": "narrative_story-0000",
+        "n_chunks": 6,
+        "doc_type": "narrative",
+        "detection_confidence": 0.9819,
+        "fallback": false
+      }
+    },
+    {
+      "chunk": "The handwriting was her brother's. She had not seen it in thirty years, not since the night he had walked out of their mother's kitchen and told them all that the sea was no place for a man with ambition. She had called him a coward then. He had called her a fool, and the door had closed behind him with a sound she could still hear on quiet evenings.",
+      "strategy": "semantic + merge + token",
+      "length": 70,
+      "tokens": 80,
+      "metadata": {
+        "start_char": 379,
+        "end_char": 731,
+        "n_sentences": 1,
+        "threshold": 0.05,
+        "mean_boundary_sim": null,
+        "chunk_index": 1,
+        "merged_from": 3,
+        "strategy_chain": [
+          "semantic",
+          "merge",
+          "token"
+        ],
+        "doc_id": "narrative_story",
+        "chunk_id": "narrative_story-0001",
+        "n_chunks": 6,
+        "doc_type": "narrative",
+        "detection_confidence": 0.9819,
+        "fallback": false
+      }
+    },
+    {
+      "chunk": "\"Dear Marta,\" the letter began, \"I am told you are still at the light. I have thought of you every time I saw a beam across the water, in every harbour, under every sky.\" She stopped reading and looked out of the window. A single gull hung motionless against the grey, and beyond it the waves rolled in with their usual patience.",
+      "strategy": "semantic + merge + token",
+      "length": 62,
+      "tokens": 75,
+      "metadata": {
+        "start_char": 733,
+        "end_char": 1062,
+        "n_sentences": 1,
+        "threshold": 0.05,
+        "mean_boundary_sim": null,
+        "chunk_index": 2,
+        "merged_from": 4,
+        "strategy_chain": [
+          "semantic",
+          "merge",
+          "token"
+        ],
+        "doc_id": "narrative_story",
+        "chunk_id": "narrative_story-0002",
+        "n_chunks": 6,
+        "doc_type": "narrative",
+        "detection_confidence": 0.9819,
+        "fallback": false
+      }
+    },
+    {
+      "chunk": "She remembered how he used to climb the rocks at low tide to collect shells for her, filling his pockets until his coat sagged on one side. Their father would scold him, and then, when he thought nobody was watching, he would turn the shells over in his rough hands and smile. Those had been good days, before the arguments, before the long silences that had grown like moss over everything.\n\nThe letter went on for two pages.",
+      "strategy": "semantic + merge + token",
+      "length": 78,
+      "tokens": 88,
+      "metadata": {
+        "start_char": 1064,
+        "end_char": 1490,
+        "n_sentences": 1,
+        "threshold": 0.05,
+        "mean_boundary_sim": null,
+        "chunk_index": 3,
+        "merged_from": 3,
+        "strategy_chain": [
+          "semantic",
+          "merge",
+          "token"
+        ],
+        "doc_id": "narrative_story",
+        "chunk_id": "narrative_story-0003",
+        "n_chunks": 6,
+        "doc_type": "narrative",
+        "detection_confidence": 0.9819,
+        "fallback": false
+      }
+    },
+    {
+      "chunk": "He wrote that he had been a ship's engineer and then a harbour clerk, that he had married late and lost his wife young, and that he was tired in a way that sleep did not mend. He wrote that he was sorry. He did not ask her to forgive him, which was exactly why she wanted to.",
+      "strategy": "semantic + merge + token",
+      "length": 58,
+      "tokens": 66,
+      "metadata": {
+        "start_char": 1491,
+        "end_char": 1766,
+        "n_sentences": 2,
+        "threshold": 0.05,
+        "mean_boundary_sim": 0.1737,
+        "chunk_index": 4,
+        "merged_from": 2,
+        "strategy_chain": [
+          "semantic",
+          "merge",
+          "token"
+        ],
+        "doc_id": "narrative_story",
+        "chunk_id": "narrative_story-0004",
+        "n_chunks": 6,
+        "doc_type": "narrative",
+        "detection_confidence": 0.9819,
+        "fallback": false
+      }
+    },
+    {
+      "chunk": "When she finished, the light outside had begun to fade. Marta stood slowly, her knees aching, and lit the lamp as she did every evening, watching the beam swing out across the dark water. Then she went downstairs, found a pen in the kitchen drawer, and began to write back. She wrote that the door was open. She wrote that the shells were still on the windowsill, every one of them, and that the tide would be low on Thursday.",
+      "strategy": "semantic + merge + token",
+      "length": 80,
+      "tokens": 93,
+      "metadata": {
+        "start_char": 1768,
+        "end_char": 2194,
+        "n_sentences": 1,
+        "threshold": 0.05,
+        "mean_boundary_sim": null,
+        "chunk_index": 5,
+        "merged_from": 4,
+        "strategy_chain": [
+          "semantic",
+          "merge",
+          "token"
+        ],
+        "doc_id": "narrative_story",
+        "chunk_id": "narrative_story-0005",
+        "n_chunks": 6,
+        "doc_type": "narrative",
+        "detection_confidence": 0.9819,
+        "fallback": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+Adaptive chunking of blog_mixed_opinion.txt
+Detected type : narrative (confidence 0.98, margin 0.97)
+Pipeline      : semantic+merge+token  (fallback used: False)
+Chunks        : 6
+
+------------------------------------------------------------------------------
+[blog_mixed_opinion-0000] strategy=semantic + merge + token | words=76 | tokens=84 | chars=0-413
+------------------------------------------------------------------------------
+Why I Stopped Trusting My Own Search Box
+
+Last spring I spent three weeks convinced that our new search feature was brilliant. The demo had gone well, my manager had smiled, and I had even bragged about it to a friend over coffee. Then a customer asked a question I had never tested, and the answer that came back was confidently, politely wrong.
+
+I went back through the logs that night and felt my stomach drop.
+
+------------------------------------------------------------------------------
+[blog_mixed_opinion-0001] strategy=semantic + merge + token | words=75 | tokens=87 | chars=414-818
+------------------------------------------------------------------------------
+The right document had been in the system the whole time. The trouble was that we had sliced it into pieces so mechanically that the sentence containing the answer had been cut in half. One piece ended with the words "the refund is available when", and the next began with "the order has not shipped". Neither piece, on its own, said anything useful.
+
+It is easy to blame the model in a moment like that.
+
+------------------------------------------------------------------------------
+[blog_mixed_opinion-0002] strategy=semantic + merge + token | words=79 | tokens=89 | chars=819-1229
+------------------------------------------------------------------------------
+People like to say that the machine is not smart enough, or that it needs more training. I think that is mostly a way of avoiding an uncomfortable truth: we had handed the machine a pile of torn paper and then acted surprised that it could not read the letter.
+
+So I did the boring thing and read our chunks. Not a summary of them, not a dashboard, but the actual text, a few hundred pieces, one after another.
+
+------------------------------------------------------------------------------
+[blog_mixed_opinion-0003] strategy=semantic + merge + token | words=57 | tokens=64 | chars=1230-1546
+------------------------------------------------------------------------------
+It took an afternoon. Some were lovely. Some started in the middle of a thought. A few were nothing but a heading and a date. I realised that nobody on the team had ever looked at them, because the pipeline reported success and everyone moved on.
+
+What changed my mind most was how differently the documents behaved.
+
+------------------------------------------------------------------------------
+[blog_mixed_opinion-0004] strategy=semantic + merge + token | words=58 | tokens=65 | chars=1547-1880
+------------------------------------------------------------------------------
+Our product guide, with its tidy headings, practically begged to be split along those headings. The long customer stories wandered from topic to topic, and cutting them at fixed lengths felt like carving a loaf of bread with a ruler. The meeting notes were the strangest of all, a stream of half sentences where no rule seemed right.
+
+------------------------------------------------------------------------------
+[blog_mixed_opinion-0005] strategy=semantic + merge + token | words=105 | tokens=122 | chars=1882-2444
+------------------------------------------------------------------------------
+I am not saying there is a perfect method. There is not, and anyone who tells you otherwise is selling something. But I do believe that the first question should never be "which splitter should we use?" The first question should be "what kind of thing are we splitting?" Once you ask that, the rest becomes a conversation instead of a configuration.
+
+These days, when someone shows me a demo, I ask to see ten random pieces of their data before I look at a single answer. It is a small habit, and it has saved me from a great deal of confident, polite wrongness.

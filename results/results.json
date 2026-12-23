@@ -1,0 +1,581 @@
+{
+  "detection": [
+    {
+      "document": "markdown_readme.md",
+      "expected": "markdown",
+      "detected": "markdown",
+      "correct": true,
+      "confidence": 0.6268,
+      "margin": 0.3586,
+      "p_markdown": 0.6268,
+      "p_technical_documentation": 0.2682,
+      "p_narrative": 0.0109,
+      "p_plain_text": 0.094
+    },
+    {
+      "document": "mixed_document.md",
+      "expected": "markdown",
+      "detected": "markdown",
+      "correct": true,
+      "confidence": 0.6525,
+      "margin": 0.3965,
+      "p_markdown": 0.6525,
+      "p_technical_documentation": 0.0217,
+      "p_narrative": 0.0699,
+      "p_plain_text": 0.256
+    },
+    {
+      "document": "technical_rag_explainer.txt",
+      "expected": "technical_documentation",
+      "detected": "technical_documentation",
+      "correct": true,
+      "confidence": 0.754,
+      "margin": 0.5936,
+      "p_markdown": 0.0185,
+      "p_technical_documentation": 0.754,
+      "p_narrative": 0.0672,
+      "p_plain_text": 0.1603
+    },
+    {
+      "document": "blog_mixed_opinion.txt",
+      "expected": "narrative",
+      "detected": "narrative",
+      "correct": true,
+      "confidence": 0.9797,
+      "margin": 0.9672,
+      "p_markdown": 0.0039,
+      "p_technical_documentation": 0.0039,
+      "p_narrative": 0.9797,
+      "p_plain_text": 0.0125
+    },
+    {
+      "document": "narrative_story.txt",
+      "expected": "narrative",
+      "detected": "narrative",
+      "correct": true,
+      "confidence": 0.9819,
+      "margin": 0.9709,
+      "p_markdown": 0.0036,
+      "p_technical_documentation": 0.0036,
+      "p_narrative": 0.9819,
+      "p_plain_text": 0.0109
+    },
+    {
+      "document": "plain_meeting_notes.txt",
+      "expected": "plain_text",
+      "detected": "plain_text",
+      "correct": true,
+      "confidence": 0.9815,
+      "margin": 0.9711,
+      "p_markdown": 0.0041,
+      "p_technical_documentation": 0.0041,
+      "p_narrative": 0.0104,
+      "p_plain_text": 0.9815
+    }
+  ],
+  "controller": [
+    {
+      "document": "markdown_readme.md",
+      "detected": "markdown",
+      "confidence": 0.6268,
+      "pipeline": "structure+sentence+token",
+      "fallback": false,
+      "n_chunks": 9,
+      "mean_words": 43.11,
+      "mean_tokens": 59.56,
+      "std_tokens": 28.39,
+      "max_tokens": 122,
+      "token_compliance_pct": 100.0,
+      "overall_score": 0.7943
+    },
+    {
+      "document": "mixed_document.md",
+      "detected": "markdown",
+      "confidence": 0.6525,
+      "pipeline": "structure+sentence+token",
+      "fallback": false,
+      "n_chunks": 5,
+      "mean_words": 69.6,
+      "mean_tokens": 84.4,
+      "std_tokens": 31.32,
+      "max_tokens": 116,
+      "token_compliance_pct": 100.0,
+      "overall_score": 0.7599
+    },
+    {
+      "document": "technical_rag_explainer.txt",
+      "detected": "technical_documentation",
+      "confidence": 0.754,
+      "pipeline": "sentence+token",
+      "fallback": false,
+      "n_chunks": 5,
+      "mean_words": 91.4,
+      "mean_tokens": 104.6,
+      "std_tokens": 3.44,
+      "max_tokens": 108,
+      "token_compliance_pct": 100.0,
+      "overall_score": 0.8318
+    },
+    {
+      "document": "blog_mixed_opinion.txt",
+      "detected": "narrative",
+      "confidence": 0.9797,
+      "pipeline": "semantic+merge+token",
+      "fallback": false,
+      "n_chunks": 6,
+      "mean_words": 75.0,
+      "mean_tokens": 85.17,
+      "std_tokens": 19.28,
+      "max_tokens": 122,
+      "token_compliance_pct": 100.0,
+      "overall_score": 0.7956
+    },
+    {
+      "document": "narrative_story.txt",
+      "detected": "narrative",
+      "confidence": 0.9819,
+      "pipeline": "semantic+merge+token",
+      "fallback": false,
+      "n_chunks": 6,
+      "mean_words": 69.83,
+      "mean_tokens": 80.17,
+      "std_tokens": 8.71,
+      "max_tokens": 93,
+      "token_compliance_pct": 100.0,
+      "overall_score": 0.8042
+    },
+    {
+      "document": "plain_meeting_notes.txt",
+      "detected": "plain_text",
+      "confidence": 0.9815,
+      "pipeline": "sentence_overlap+token",
+      "fallback": false,
+      "n_chunks": 4,
+      "mean_words": 74.25,
+      "mean_tokens": 82.75,
+      "std_tokens": 35.72,
+      "max_tokens": 107,
+      "token_compliance_pct": 100.0,
+      "overall_score": 0.7032
+    }
+  ],
+  "edge_cases": [
+    {
+      "case": "empty",
+      "detected": "plain_text",
+      "confidence": 0.0,
+      "pipeline": "-",
+      "fallback": true,
+      "n_chunks": 0
+    },
+    {
+      "case": "very short",
+      "detected": "plain_text",
+      "confidence": 0.9379,
+      "pipeline": "sentence_overlap+token",
+      "fallback": false,
+      "n_chunks": 1
+    },
+    {
+      "case": "ambiguous mix",
+      "detected": "technical_documentation",
+      "confidence": 0.5172,
+      "pipeline": "sentence+token",
+      "fallback": true,
+      "n_chunks": 1
+    }
+  ],
+  "aggregate": [
+    {
+      "pipeline": "fixed",
+      "kind": "single",
+      "n_chunks": 4.0,
+      "mean_tokens": 116.195,
+      "fragment_ratio": 0.1167,
+      "redundancy": 0.0,
+      "boundary_alignment": 0.1278,
+      "coherence": 0.0488,
+      "hit_rate": 0.875,
+      "mrr": 0.9375,
+      "answer_integrity": 1.0,
+      "overall_score": 0.4852
+    },
+    {
+      "pipeline": "overlap",
+      "kind": "single",
+      "n_chunks": 4.1667,
+      "mean_tokens": 130.625,
+      "fragment_ratio": 0.0,
+      "redundancy": 0.139,
+      "boundary_alignment": 0.1444,
+      "coherence": 0.0496,
+      "hit_rate": 0.6944,
+      "mrr": 0.8403,
+      "answer_integrity": 1.0,
+      "overall_score": 0.4853
+    },
+    {
+      "pipeline": "token",
+      "kind": "single",
+      "n_chunks": 3.5,
+      "mean_tokens": 134.4033,
+      "fragment_ratio": 0.0417,
+      "redundancy": 0.0,
+      "boundary_alignment": 0.3055,
+      "coherence": 0.0468,
+      "hit_rate": 0.7778,
+      "mrr": 0.8264,
+      "answer_integrity": 0.9028,
+      "overall_score": 0.5518
+    },
+    {
+      "pipeline": "sentence",
+      "kind": "single",
+      "n_chunks": 4.5,
+      "mean_tokens": 102.95,
+      "fragment_ratio": 0.0333,
+      "redundancy": 0.0,
+      "boundary_alignment": 1.0,
+      "coherence": 0.0548,
+      "hit_rate": 0.8194,
+      "mrr": 0.8854,
+      "answer_integrity": 1.0,
+      "overall_score": 0.7578
+    },
+    {
+      "pipeline": "semantic",
+      "kind": "single",
+      "n_chunks": 18.6667,
+      "mean_tokens": 25.1483,
+      "fragment_ratio": 0.7369,
+      "redundancy": 0.0,
+      "boundary_alignment": 1.0,
+      "coherence": 0.1504,
+      "hit_rate": 0.7361,
+      "mrr": 0.8264,
+      "answer_integrity": 1.0,
+      "overall_score": 0.7425
+    },
+    {
+      "pipeline": "structure",
+      "kind": "single",
+      "n_chunks": 3.0,
+      "mean_tokens": 327.4933,
+      "fragment_ratio": 0.0185,
+      "redundancy": 0.0,
+      "boundary_alignment": 0.6667,
+      "coherence": 0.0595,
+      "hit_rate": 0.875,
+      "mrr": 0.9271,
+      "answer_integrity": 1.0,
+      "overall_score": 0.578
+    },
+    {
+      "pipeline": "structure+sentence+token",
+      "kind": "hybrid",
+      "n_chunks": 5.3333,
+      "mean_tokens": 91.4933,
+      "fragment_ratio": 0.0185,
+      "redundancy": 0.0,
+      "boundary_alignment": 1.0,
+      "coherence": 0.0629,
+      "hit_rate": 0.8194,
+      "mrr": 0.8854,
+      "answer_integrity": 1.0,
+      "overall_score": 0.8037
+    },
+    {
+      "pipeline": "sentence+token",
+      "kind": "hybrid",
+      "n_chunks": 4.5,
+      "mean_tokens": 102.95,
+      "fragment_ratio": 0.0333,
+      "redundancy": 0.0,
+      "boundary_alignment": 1.0,
+      "coherence": 0.0548,
+      "hit_rate": 0.8194,
+      "mrr": 0.8854,
+      "answer_integrity": 1.0,
+      "overall_score": 0.7578
+    },
+    {
+      "pipeline": "semantic+merge+token",
+      "kind": "hybrid",
+      "n_chunks": 5.5,
+      "mean_tokens": 83.79,
+      "fragment_ratio": 0.0,
+      "redundancy": 0.0,
+      "boundary_alignment": 1.0,
+      "coherence": 0.054,
+      "hit_rate": 0.7778,
+      "mrr": 0.8722,
+      "answer_integrity": 1.0,
+      "overall_score": 0.7645
+    },
+    {
+      "pipeline": "sentence_overlap+token",
+      "kind": "hybrid",
+      "n_chunks": 5.3333,
+      "mean_tokens": 99.3033,
+      "fragment_ratio": 0.0417,
+      "redundancy": 0.1247,
+      "boundary_alignment": 1.0,
+      "coherence": 0.0474,
+      "hit_rate": 0.8194,
+      "mrr": 0.8931,
+      "answer_integrity": 1.0,
+      "overall_score": 0.7092
+    }
+  ],
+  "paired_improvements": [
+    {
+      "document": "markdown_readme.md",
+      "hybrid": "structure+sentence+token",
+      "single": "sentence",
+      "single_score": 0.6554,
+      "hybrid_score": 0.7943,
+      "delta": 0.1389
+    },
+    {
+      "document": "markdown_readme.md",
+      "hybrid": "semantic+merge+token",
+      "single": "semantic",
+      "single_score": 0.7851,
+      "hybrid_score": 0.7081,
+      "delta": -0.077
+    },
+    {
+      "document": "markdown_readme.md",
+      "hybrid": "sentence_overlap+token",
+      "single": "overlap",
+      "single_score": 0.4707,
+      "hybrid_score": 0.6422,
+      "delta": 0.1715
+    },
+    {
+      "document": "markdown_readme.md",
+      "hybrid": "sentence+token",
+      "single": "fixed",
+      "single_score": 0.4638,
+      "hybrid_score": 0.6554,
+      "delta": 0.1916
+    },
+    {
+      "document": "mixed_document.md",
+      "hybrid": "structure+sentence+token",
+      "single": "sentence",
+      "single_score": 0.6231,
+      "hybrid_score": 0.7599,
+      "delta": 0.1368
+    },
+    {
+      "document": "mixed_document.md",
+      "hybrid": "semantic+merge+token",
+      "single": "semantic",
+      "single_score": 0.7227,
+      "hybrid_score": 0.6749,
+      "delta": -0.0478
+    },
+    {
+      "document": "mixed_document.md",
+      "hybrid": "sentence_overlap+token",
+      "single": "overlap",
+      "single_score": 0.4503,
+      "hybrid_score": 0.6038,
+      "delta": 0.1535
+    },
+    {
+      "document": "mixed_document.md",
+      "hybrid": "sentence+token",
+      "single": "fixed",
+      "single_score": 0.4664,
+      "hybrid_score": 0.6231,
+      "delta": 0.1567
+    },
+    {
+      "document": "technical_rag_explainer.txt",
+      "hybrid": "structure+sentence+token",
+      "single": "sentence",
+      "single_score": 0.8318,
+      "hybrid_score": 0.8318,
+      "delta": 0.0
+    },
+    {
+      "document": "technical_rag_explainer.txt",
+      "hybrid": "semantic+merge+token",
+      "single": "semantic",
+      "single_score": 0.7137,
+      "hybrid_score": 0.7986,
+      "delta": 0.0849
+    },
+    {
+      "document": "technical_rag_explainer.txt",
+      "hybrid": "sentence_overlap+token",
+      "single": "overlap",
+      "single_score": 0.5072,
+      "hybrid_score": 0.7741,
+      "delta": 0.2669
+    },
+    {
+      "document": "technical_rag_explainer.txt",
+      "hybrid": "sentence+token",
+      "single": "fixed",
+      "single_score": 0.4809,
+      "hybrid_score": 0.8318,
+      "delta": 0.3509
+    },
+    {
+      "document": "blog_mixed_opinion.txt",
+      "hybrid": "structure+sentence+token",
+      "single": "sentence",
+      "single_score": 0.8209,
+      "hybrid_score": 0.8209,
+      "delta": 0.0
+    },
+    {
+      "document": "blog_mixed_opinion.txt",
+      "hybrid": "semantic+merge+token",
+      "single": "semantic",
+      "single_score": 0.7445,
+      "hybrid_score": 0.7956,
+      "delta": 0.0511
+    },
+    {
+      "document": "blog_mixed_opinion.txt",
+      "hybrid": "sentence_overlap+token",
+      "single": "overlap",
+      "single_score": 0.447,
+      "hybrid_score": 0.7763,
+      "delta": 0.3293
+    },
+    {
+      "document": "blog_mixed_opinion.txt",
+      "hybrid": "sentence+token",
+      "single": "fixed",
+      "single_score": 0.5286,
+      "hybrid_score": 0.8209,
+      "delta": 0.2923
+    },
+    {
+      "document": "narrative_story.txt",
+      "hybrid": "structure+sentence+token",
+      "single": "sentence",
+      "single_score": 0.7921,
+      "hybrid_score": 0.7921,
+      "delta": 0.0
+    },
+    {
+      "document": "narrative_story.txt",
+      "hybrid": "semantic+merge+token",
+      "single": "semantic",
+      "single_score": 0.7748,
+      "hybrid_score": 0.8042,
+      "delta": 0.0294
+    },
+    {
+      "document": "narrative_story.txt",
+      "hybrid": "sentence_overlap+token",
+      "single": "overlap",
+      "single_score": 0.5295,
+      "hybrid_score": 0.7559,
+      "delta": 0.2264
+    },
+    {
+      "document": "narrative_story.txt",
+      "hybrid": "sentence+token",
+      "single": "fixed",
+      "single_score": 0.4703,
+      "hybrid_score": 0.7921,
+      "delta": 0.3218
+    },
+    {
+      "document": "plain_meeting_notes.txt",
+      "hybrid": "structure+sentence+token",
+      "single": "sentence",
+      "single_score": 0.8233,
+      "hybrid_score": 0.8233,
+      "delta": 0.0
+    },
+    {
+      "document": "plain_meeting_notes.txt",
+      "hybrid": "semantic+merge+token",
+      "single": "semantic",
+      "single_score": 0.7144,
+      "hybrid_score": 0.8054,
+      "delta": 0.091
+    },
+    {
+      "document": "plain_meeting_notes.txt",
+      "hybrid": "sentence_overlap+token",
+      "single": "overlap",
+      "single_score": 0.5068,
+      "hybrid_score": 0.7032,
+      "delta": 0.1964
+    },
+    {
+      "document": "plain_meeting_notes.txt",
+      "hybrid": "sentence+token",
+      "single": "fixed",
+      "single_score": 0.5011,
+      "hybrid_score": 0.8233,
+      "delta": 0.3222
+    }
+  ],
+  "adaptive_vs_baselines": [
+    {
+      "document": "markdown_readme.md",
+      "adaptive": 0.7943,
+      "best_single": 0.7943,
+      "mean_single": 0.6181,
+      "worst_single": 0.4638
+    },
+    {
+      "document": "mixed_document.md",
+      "adaptive": 0.7599,
+      "best_single": 0.7599,
+      "mean_single": 0.5925,
+      "worst_single": 0.4503
+    },
+    {
+      "document": "technical_rag_explainer.txt",
+      "adaptive": 0.8318,
+      "best_single": 0.8318,
+      "mean_single": 0.5942,
+      "worst_single": 0.4809
+    },
+    {
+      "document": "blog_mixed_opinion.txt",
+      "adaptive": 0.7956,
+      "best_single": 0.8209,
+      "mean_single": 0.5928,
+      "worst_single": 0.447
+    },
+    {
+      "document": "narrative_story.txt",
+      "adaptive": 0.8042,
+      "best_single": 0.7921,
+      "mean_single": 0.5876,
+      "worst_single": 0.4699
+    },
+    {
+      "document": "plain_meeting_notes.txt",
+      "adaptive": 0.7032,
+      "best_single": 0.8233,
+      "mean_single": 0.6153,
+      "worst_single": 0.4777
+    }
+  ],
+  "config": {
+    "max_tokens": 160,
+    "max_words": 100,
+    "min_tokens": 60,
+    "sentence_overlap": 1,
+    "token_overlap": 0,
+    "window_chars": 700,
+    "window_overlap": 120,
+    "fixed_chars": 700,
+    "semantic_threshold": 0.05,
+    "low_confidence": 0.55,
+    "fallback_pipeline": "sentence+token"
+  }
+}
